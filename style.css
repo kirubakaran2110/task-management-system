@@ -1,0 +1,287 @@
+/* =========================
+   GLOBAL
+========================= */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #333;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  background: #ffffff;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  color: #667eea;
+}
+
+.nav-btn {
+  text-decoration: none;
+  padding: 10px 18px;
+  background: #667eea;
+  color: white;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.nav-btn:hover {
+  background: #5563d9;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+  text-align: center;
+  padding: 90px 20px 60px;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Primary button (used everywhere) */
+.primary-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background: white;
+  color: #667eea;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.primary-btn:hover {
+  background: #f2f3ff;
+}
+
+/* =========================
+   FEATURES
+========================= */
+.features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 60px 20px;
+}
+
+.feature-card {
+  background: white;
+  color: #333;
+  padding: 30px 25px;
+  width: 260px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* =========================
+   LOGIN
+========================= */
+.login-container {
+  background: white;
+  padding: 40px;
+  width: 360px;
+  margin: 120px auto;
+  border-radius: 16px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background: #5563d9;
+}
+
+/* =========================
+   DASHBOARD HEADER
+========================= */
+.dashboard-header {
+  background: white;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.dashboard-header h2 {
+  margin: 0;
+}
+
+/* Logout button */
+.logout-btn {
+  background: #ff5c5c;
+  border: none;
+  padding: 10px 18px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.logout-btn:hover {
+  background: #e04a4a;
+}
+
+/* =========================
+   ADMIN / USER CARD
+========================= */
+.admin-container,
+.center-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+}
+
+.card,
+.dashboard-card {
+  background: white;
+  width: 420px;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.card input,
+.dashboard-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+/* =========================
+   STATUS & MESSAGES
+========================= */
+.error {
+  margin-top: 12px;
+  color: #e53935;
+  text-align: center;
+  font-size: 14px;
+}
+
+.success {
+  margin-top: 12px;
+  color: #2e7d32;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar,
+  .dashboard-header {
+    padding: 15px 20px;
+  }
+}
+.table-container {
+  width: 80%;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background: #f4f4f4;
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.badge.TODO {
+  background: orange;
+}
+
+.badge.DONE {
+  background: green;
+}

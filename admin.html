@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="dashboard-header">
+  <h2>👑 Admin Dashboard</h2>
+  <button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+<!-- ASSIGN TASK CARD -->
+<div class="admin-container">
+  <div class="card">
+    <h3>📌 Assign Task</h3>
+
+    <input id="title" type="text" placeholder="Task Title" />
+    <input id="description" type="text" placeholder="Task Description" />
+    <input id="assignedTo" type="email" placeholder="Assign to (user email)" />
+
+    <!-- IMPORTANT: type=button (prevents page reload) -->
+    <button type="button" class="primary-btn" onclick="assignTask()">
+      Assign Task
+    </button>
+
+    <p id="msg"></p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

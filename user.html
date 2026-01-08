@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadUserTasks()">
+
+<!-- HEADER -->
+<div class="dashboard-header">
+  <h2>👤 My Tasks</h2>
+  <button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+<!-- TASK TABLE -->
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Description</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+
+    <!-- IMPORTANT: tbody id must match JS -->
+    <tbody id="taskTable">
+      <!-- Tasks will be injected here -->
+    </tbody>
+  </table>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
